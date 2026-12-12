@@ -1,0 +1,7 @@
+---
+title: "Magnetic Core Loss Regression"
+---
+
+## Project Overview
+
+This study aimed to identify the most accurate method for predicting core loss under varying operating conditions. The models compared were linear regression, random forest, XGBoost and a multilayer perceptron (MLP).

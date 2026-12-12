@@ -1,11 +1,19 @@
 ---
-title: "qilinsong.github.io"
+title: "Qilin Song"
+about:
+  template: jolla
+  image: images/lebron.jpg
 ---
 
-This is a Quarto website.
+## Education
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+| Degree | University | Dates |
+|----|----|----|
+| Master of Engineering in Electrical and Computer Engineering | University of British Columbia | Sep. 2026 – Expected Dec. 2028 |
+| Bachelor of Applied Science in Electrical Engineering | University of British Columbia | Sep. 2021 – May 2026 |
 
-```{r}
-1 + 1
-```
+::: callout-note
+## Photo Credit
+
+LeBron James photo by Erik Drost, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lebron_James_2022small.jpg). Licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+:::

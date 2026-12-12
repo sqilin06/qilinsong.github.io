@@ -1,0 +1,9 @@
+---
+title: "Projects"
+listing:
+  contents:
+    - core-loss.qmd
+    - gapminder.qmd
+---
+
+## Selected Projects

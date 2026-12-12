@@ -2,8 +2,7 @@
 title: "About"
 ---
 
-About this site
+## Research Interests
 
-```{r}
-1 + 1
-```
+- Power systems
+- Machine learning for energy applications

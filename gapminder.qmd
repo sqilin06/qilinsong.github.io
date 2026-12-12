@@ -1,0 +1,9 @@
+---
+title: "Gapminder Life Expectancy Explorer"
+---
+
+## Project Overview
+
+This R Shiny app, called **Gapminder Life Expectancy Explorer**, lets users compare life expectancy across countries in a selected continent and year.
+
+You can test out the app for yourself on [Shinyapps.io](https://sqilin06.shinyapps.io/gapminder-explorer/).

@@ -2,15 +2,63 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "qilinsong.github.io",
+    "title": "Qilin Song",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Degree\nUniversity\nDates\n\n\n\n\nMaster of Engineering in Electrical and Computer Engineering\nUniversity of British Columbia\nSep. 2026 – Expected Dec. 2028\n\n\nBachelor of Applied Science in Electrical Engineering\nUniversity of British Columbia\nSep. 2021 – May 2026\n\n\n\n\n\n\n\n\n\nNotePhoto Credit\n\n\n\nLeBron James photo by Erik Drost, via Wikimedia Commons. Licensed under CC BY 2.0."
   },
   {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Power systems\nMachine learning for energy applications",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Qilin Song",
+    "section": "",
+    "text": "Degree\nUniversity\nDates\n\n\n\n\nMaster of Engineering in Electrical and Computer Engineering\nUniversity of British Columbia\nSep. 2026 – Expected Dec. 2028\n\n\nBachelor of Applied Science in Electrical Engineering\nUniversity of British Columbia\nSep. 2021 – May 2026\n\n\n\n\n\n\n\n\n\nNotePhoto Credit\n\n\n\nLeBron James photo by Erik Drost, via Wikimedia Commons. Licensed under CC BY 2.0."
+  },
+  {
+    "objectID": "about.html#research-interests",
+    "href": "about.html#research-interests",
+    "title": "About",
+    "section": "",
+    "text": "Power systems\nMachine learning for energy applications",
+    "crumbs": [
+      "About"
+    ]
+  },
+  {
+    "objectID": "core-loss.html",
+    "href": "core-loss.html",
+    "title": "Magnetic Core Loss Regression",
+    "section": "",
+    "text": "This study aimed to identify the most accurate method for predicting core loss under varying operating conditions. The models compared were linear regression, random forest, XGBoost and a multilayer perceptron (MLP)."
+  },
+  {
+    "objectID": "core-loss.html#project-overview",
+    "href": "core-loss.html#project-overview",
+    "title": "Magnetic Core Loss Regression",
+    "section": "",
+    "text": "This study aimed to identify the most accurate method for predicting core loss under varying operating conditions. The models compared were linear regression, random forest, XGBoost and a multilayer perceptron (MLP)."
+  },
+  {
+    "objectID": "gapminder.html",
+    "href": "gapminder.html",
+    "title": "Gapminder Life Expectancy Explorer",
+    "section": "",
+    "text": "This R Shiny app, called Gapminder Life Expectancy Explorer, lets users compare life expectancy across countries in a selected continent and year.\nYou can test out the app for yourself on Shinyapps.io."
+  },
+  {
+    "objectID": "gapminder.html#project-overview",
+    "href": "gapminder.html#project-overview",
+    "title": "Gapminder Life Expectancy Explorer",
+    "section": "",
+    "text": "This R Shiny app, called Gapminder Life Expectancy Explorer, lets users compare life expectancy across countries in a selected continent and year.\nYou can test out the app for yourself on Shinyapps.io."
   }
 ]

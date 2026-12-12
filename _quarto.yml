@@ -4,16 +4,26 @@ project:
 
 website:
   title: "qilinsong.github.io"
+  favicon: images/lebron.jpg
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - sidebar:more
+  sidebar:
+    - id: more
+      title: "More"
+      style: docked
+      background: light
+      collapse-level: 2
+      contents:
+        - about.qmd
+        - projects.qmd
 
 format:
   html:
     theme:
-      - cosmo
+      - flatly
       - brand
     css: styles.css
     toc: true
